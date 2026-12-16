@@ -1,7 +1,7 @@
 {
-  "versionCode": 28,
-  "versionName": "0.4.0",
-  "url": "https://raw.githubusercontent.com/Yang-Yin734/chengdian-pocket/main/apk/chengdian-pocket-0.4.0.apk",
-  "notes": "教室/考试同步走「云中成电」（校外 WebVPN）终于能自动登录了。实测发现门户不会把统一身份认证的会话 cookie 回传给客户端（只剩 wengine_vpn_ticket），所以任何 HTTP 客户端提交表单都被回「当前登录会话已失效」——0.3.9 就是死在这。0.4.0 改成在网页里代填学号密码并点登录，由门户自己的 JS 完成加密提交，失败会自动退回手动。另：登录页双 tab、提交按钮是 #login_submit 等真实结构已对齐。",
-  "sha256": "972c1a532931670105c30184f6bdc2d3e8444fbc150a33f176338ba248987854"
+  "versionCode": 29,
+  "versionName": "0.4.1",
+  "url": "https://raw.githubusercontent.com/Yang-Yin734/chengdian-pocket/main/apk/chengdian-pocket-0.4.1.apk",
+  "notes": "考试区分「期中 / 期末 / 补缓考」：同步时分别查询并记录考试类型，考试页可按类型筛选、每条带类型标签。空闲教室改用学校真正的入口「教室借用申请 → 教室申请 → 查找教室」，自动逐节查全天 12 节并合并出每间教室的空闲节次；楼栋筛选对齐教务的「品学楼A区 / 品学楼B区 / 品学楼C区 / 立人楼」。学校部分日期会提示「禁止该时间申请教室借用」，换一天再查即可。",
+  "sha256": "53bf64c87b8b92e315132d513e201f135e6d3aecd7eee84c73e4449ac0f306a4"
 }
