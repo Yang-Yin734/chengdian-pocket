@@ -1,7 +1,7 @@
 {
-  "versionCode": 30,
-  "versionName": "0.4.2",
-  "url": "https://raw.githubusercontent.com/Yang-Yin734/chengdian-pocket/main/apk/chengdian-pocket-0.4.2.apk",
-  "notes": "界面改版：设置融入「我的」页（教务账号/重新登录/云中成电自检/记住密码/晚间提醒/桌面小组件/检查更新），日程页去掉老设置齿轮；课程表参考 WakeUp 重做：精简顶栏、一屏 12 节、干净网格与日期栏、今天高亮、课程色块与详情卡、左右滑动切周。",
-  "sha256": "f9b5774b27186fc8850d6479611afef018ce0b2cb3db1e1dcc1cb684521e4654"
+  "versionCode": 31,
+  "versionName": "0.4.3",
+  "url": "https://raw.githubusercontent.com/Yang-Yin734/chengdian-pocket/main/apk/chengdian-pocket-0.4.3.apk",
+  "notes": "修三处实测问题：1) 考试同步不再在页面没加载完时直接读——先探测页面就绪（空白/安全校验自动重载），再异步查询期末/期中/补缓考并轮询结果；2) 教务页面首次打开空白会自动重新载入（考试/课表/手动登录页均生效），不用退出重进；3) 空闲教室改从成电飞书公开课表接口计算当天各教室空闲节次，不再走教务教室借用申请页。",
+  "sha256": "40b621060fc01ff3b459da8ecb1bb2abc5b463ed50c3b969cf78032401645a55"
 }
