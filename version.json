@@ -1,7 +1,7 @@
 {
-  "versionCode": 31,
-  "versionName": "0.4.3",
-  "url": "https://raw.githubusercontent.com/Yang-Yin734/chengdian-pocket/main/apk/chengdian-pocket-0.4.3.apk",
-  "notes": "修三处实测问题：1) 考试同步不再在页面没加载完时直接读——先探测页面就绪（空白/安全校验自动重载），再异步查询期末/期中/补缓考并轮询结果；2) 教务页面首次打开空白会自动重新载入（考试/课表/手动登录页均生效），不用退出重进；3) 空闲教室改从成电飞书公开课表接口计算当天各教室空闲节次，不再走教务教室借用申请页。",
-  "sha256": "40b621060fc01ff3b459da8ecb1bb2abc5b463ed50c3b969cf78032401645a55"
+  "versionCode": 32,
+  "versionName": "0.4.4",
+  "url": "https://raw.githubusercontent.com/Yang-Yin734/chengdian-pocket/main/apk/chengdian-pocket-0.4.4.apk",
+  "notes": "修考试/课表同步与空闲教室：1) 考试安排改为内置教务浏览器，登录后自己进「我的考试」，点底部「读取当前页考试安排」即可读取（当前页只有筛选壳会自动异步查期末/期中/补缓考，空白自动重载）；2) 修复课表同步把正在渲染的教务页误判成空白反复重载而同步失败；3) 空闲教室打开即自动同步（每天自动更新，可手动刷新），按教室号从小到大排序，卡片铺满剩余屏幕。",
+  "sha256": "0c2a8a09905fa8fa106c463b9548647e202bb33cbdced7cd5ec99f63e7613b04"
 }
