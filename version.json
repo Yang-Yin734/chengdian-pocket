@@ -1,7 +1,7 @@
 {
-  "versionCode": 29,
-  "versionName": "0.4.1",
-  "url": "https://raw.githubusercontent.com/Yang-Yin734/chengdian-pocket/main/apk/chengdian-pocket-0.4.1.apk",
-  "notes": "考试区分「期中 / 期末 / 补缓考」：同步时分别查询并记录考试类型，考试页可按类型筛选、每条带类型标签。空闲教室改用学校真正的入口「教室借用申请 → 教室申请 → 查找教室」，自动逐节查全天 12 节并合并出每间教室的空闲节次；楼栋筛选对齐教务的「品学楼A区 / 品学楼B区 / 品学楼C区 / 立人楼」。学校部分日期会提示「禁止该时间申请教室借用」，换一天再查即可。",
-  "sha256": "53bf64c87b8b92e315132d513e201f135e6d3aecd7eee84c73e4449ac0f306a4"
+  "versionCode": 30,
+  "versionName": "0.4.2",
+  "url": "https://raw.githubusercontent.com/Yang-Yin734/chengdian-pocket/main/apk/chengdian-pocket-0.4.2.apk",
+  "notes": "界面改版：设置融入「我的」页（教务账号/重新登录/云中成电自检/记住密码/晚间提醒/桌面小组件/检查更新），日程页去掉老设置齿轮；课程表参考 WakeUp 重做：精简顶栏、一屏 12 节、干净网格与日期栏、今天高亮、课程色块与详情卡、左右滑动切周。",
+  "sha256": "f9b5774b27186fc8850d6479611afef018ce0b2cb3db1e1dcc1cb684521e4654"
 }
