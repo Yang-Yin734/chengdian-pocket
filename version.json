@@ -1,7 +1,7 @@
 {
-  "versionCode": 33,
-  "versionName": "0.5.0",
-  "url": "https://raw.githubusercontent.com/Yang-Yin734/chengdian-pocket/main/apk/chengdian-pocket-0.5.0.apk",
-  "notes": "成电口袋 v0.5.0 体验升级：1) 考试联动日程与晚间提醒，支持手动新增/编辑/删除单场考试；2) 课程表支持单节课程手动增删改；3) 空闲教室新增清水河/沙河双校区切换，补全经管楼、主楼、二教、主楼东、四教等全校楼栋；4) 新增课表与考试一键导出 .ics 系统日历（含考前提醒）；5) 修复云中成电课表/考试同步与重复登录问题及多处界面细节。",
-  "sha256": "7a4a953ab907dd06f68c90ca99744deed54a3a24971283bd1695c251e6e4b6af"
+  "versionCode": 34,
+  "versionName": "0.5.1",
+  "url": "https://raw.githubusercontent.com/Yang-Yin734/chengdian-pocket/main/apk/chengdian-pocket-0.5.1.apk",
+  "notes": "热修教务同步与考试同步白屏：1) 显式补齐 WebView MATCH_PARENT 布局参数与加载进度条，解决部分机型打开同步页一片空白；2) 校外直连教务遇到瑞数拦截/白屏/失败时自动切换为云中成电 WebVPN 打开；3) 考试同步页顶栏新增当前域名显示、一键切换云中成电/直连与刷新按钮。",
+  "sha256": "81ad2450ba373598fbb62965081431d9deeba9574810c32d1b48e59d8b87113d"
 }
