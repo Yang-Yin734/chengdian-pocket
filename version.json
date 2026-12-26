@@ -1,7 +1,7 @@
 {
-  "versionCode": 36,
-  "versionName": "0.5.3",
-  "url": "https://raw.githubusercontent.com/Yang-Yin734/chengdian-pocket/main/apk/chengdian-pocket-0.5.3.apk",
-  "notes": "修复真机关闭云中成电后仍被强切回 WebVPN 导致白屏的问题：1) 考试同步与课表同步移除「直连遇瑞数校验/超时自动切云中成电」逻辑，直连模式稳稳等待 WebView 完成安全校验并打开统一身份认证；2) 课表同步页补齐「切直连 / 切云中成电 / 刷新 / 清会话重登」三按钮工具条，并支持直连自动代填；3) 修正「云中成电自检」直连 HTTP 202 提示文案，网关不可达时明确建议关闭云中成电走直连。",
-  "sha256": "611cadf34fb282d6f47474389f1d7cc5b2c5056d84911c5eafd6b3fb83414d47"
+  "versionCode": 37,
+  "versionName": "0.5.4",
+  "url": "https://raw.githubusercontent.com/Yang-Yin734/chengdian-pocket/main/apk/chengdian-pocket-0.5.4.apk",
+  "notes": "彻底修复真机登录后跳白屏与直连读考失败：1) 二次认证页按 URL 实时识别并弹出底部面板，新增「发验证码」按钮（即使真机网页纯白也能直接触发短信并提交），离开认证页后自动收起；2) 直连模式考试读取补齐 X-Requested-With 与 GET 兜底，MuMu 实测直连读出全部 7 场真实考试；3) 消除已存账号密码与旧 Cookie 冲突（直连统一走 WebView 内代填，旧 Cookie 按条写入并跳过超过 12 小时的陈旧会话）。",
+  "sha256": "79b59a2e62385de75cfde155f3c57c1d85f2d62b28235c076f5fe1d2a7608280"
 }
