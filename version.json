@@ -1,7 +1,7 @@
 {
-  "versionCode": 32,
-  "versionName": "0.4.4",
-  "url": "https://raw.githubusercontent.com/Yang-Yin734/chengdian-pocket/main/apk/chengdian-pocket-0.4.4.apk",
-  "notes": "修考试/课表同步与空闲教室：1) 考试安排改为内置教务浏览器，登录后自己进「我的考试」，点底部「读取当前页考试安排」即可读取（当前页只有筛选壳会自动异步查期末/期中/补缓考，空白自动重载）；2) 修复课表同步把正在渲染的教务页误判成空白反复重载而同步失败；3) 空闲教室打开即自动同步（每天自动更新，可手动刷新），按教室号从小到大排序，卡片铺满剩余屏幕。",
-  "sha256": "0c2a8a09905fa8fa106c463b9548647e202bb33cbdced7cd5ec99f63e7613b04"
+  "versionCode": 33,
+  "versionName": "0.5.0",
+  "url": "https://raw.githubusercontent.com/Yang-Yin734/chengdian-pocket/main/apk/chengdian-pocket-0.5.0.apk",
+  "notes": "成电口袋 v0.5.0 体验升级：1) 考试联动日程与晚间提醒，支持手动新增/编辑/删除单场考试；2) 课程表支持单节课程手动增删改；3) 空闲教室新增清水河/沙河双校区切换，补全经管楼、主楼、二教、主楼东、四教等全校楼栋；4) 新增课表与考试一键导出 .ics 系统日历（含考前提醒）；5) 修复云中成电课表/考试同步与重复登录问题及多处界面细节。",
+  "sha256": "7a4a953ab907dd06f68c90ca99744deed54a3a24971283bd1695c251e6e4b6af"
 }
