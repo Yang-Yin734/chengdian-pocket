@@ -1,7 +1,7 @@
 {
-  "versionCode": 34,
-  "versionName": "0.5.1",
-  "url": "https://raw.githubusercontent.com/Yang-Yin734/chengdian-pocket/main/apk/chengdian-pocket-0.5.1.apk",
-  "notes": "热修教务同步与考试同步白屏：1) 显式补齐 WebView MATCH_PARENT 布局参数与加载进度条，解决部分机型打开同步页一片空白；2) 校外直连教务遇到瑞数拦截/白屏/失败时自动切换为云中成电 WebVPN 打开；3) 考试同步页顶栏新增当前域名显示、一键切换云中成电/直连与刷新按钮。",
-  "sha256": "81ad2450ba373598fbb62965081431d9deeba9574810c32d1b48e59d8b87113d"
+  "versionCode": 35,
+  "versionName": "0.5.2",
+  "url": "https://raw.githubusercontent.com/Yang-Yin734/chengdian-pocket/main/apk/chengdian-pocket-0.5.2.apk",
+  "notes": "修复真机教务/考试同步白屏并补齐诊断工具条：1) 考试同步页新增独立工具条（切直连 / 切云中成电 / 刷新 / 清会话重登），避免小屏被挤掉；2) 实时回显连接域名、加载进度、HTTP 状态码与 HTTPS 证书错误，不再停在空白黑盒；3) 增加 6 秒首屏超时看门狗，校外直连卡死自动切换云中成电。",
+  "sha256": "0e7dbcaf9429550df10f1ead8a667920eafc2c391ce62f666993b6e4293d3d1c"
 }
