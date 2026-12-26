@@ -1,7 +1,7 @@
 {
-  "versionCode": 35,
-  "versionName": "0.5.2",
-  "url": "https://raw.githubusercontent.com/Yang-Yin734/chengdian-pocket/main/apk/chengdian-pocket-0.5.2.apk",
-  "notes": "修复真机教务/考试同步白屏并补齐诊断工具条：1) 考试同步页新增独立工具条（切直连 / 切云中成电 / 刷新 / 清会话重登），避免小屏被挤掉；2) 实时回显连接域名、加载进度、HTTP 状态码与 HTTPS 证书错误，不再停在空白黑盒；3) 增加 6 秒首屏超时看门狗，校外直连卡死自动切换云中成电。",
-  "sha256": "0e7dbcaf9429550df10f1ead8a667920eafc2c391ce62f666993b6e4293d3d1c"
+  "versionCode": 36,
+  "versionName": "0.5.3",
+  "url": "https://raw.githubusercontent.com/Yang-Yin734/chengdian-pocket/main/apk/chengdian-pocket-0.5.3.apk",
+  "notes": "修复真机关闭云中成电后仍被强切回 WebVPN 导致白屏的问题：1) 考试同步与课表同步移除「直连遇瑞数校验/超时自动切云中成电」逻辑，直连模式稳稳等待 WebView 完成安全校验并打开统一身份认证；2) 课表同步页补齐「切直连 / 切云中成电 / 刷新 / 清会话重登」三按钮工具条，并支持直连自动代填；3) 修正「云中成电自检」直连 HTTP 202 提示文案，网关不可达时明确建议关闭云中成电走直连。",
+  "sha256": "611cadf34fb282d6f47474389f1d7cc5b2c5056d84911c5eafd6b3fb83414d47"
 }
