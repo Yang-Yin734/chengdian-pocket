@@ -1,7 +1,7 @@
 {
-  "versionCode": 37,
-  "versionName": "0.5.4",
-  "url": "https://raw.githubusercontent.com/Yang-Yin734/chengdian-pocket/main/apk/chengdian-pocket-0.5.4.apk",
-  "notes": "彻底修复真机登录后跳白屏与直连读考失败：1) 二次认证页按 URL 实时识别并弹出底部面板，新增「发验证码」按钮（即使真机网页纯白也能直接触发短信并提交），离开认证页后自动收起；2) 直连模式考试读取补齐 X-Requested-With 与 GET 兜底，MuMu 实测直连读出全部 7 场真实考试；3) 消除已存账号密码与旧 Cookie 冲突（直连统一走 WebView 内代填，旧 Cookie 按条写入并跳过超过 12 小时的陈旧会话）。",
-  "sha256": "79b59a2e62385de75cfde155f3c57c1d85f2d62b28235c076f5fe1d2a7608280"
+  "versionCode": 38,
+  "versionName": "0.5.5",
+  "url": "https://raw.githubusercontent.com/Yang-Yin734/chengdian-pocket/main/apk/chengdian-pocket-0.5.5.apk",
+  "notes": "修复华为鸿蒙（卓易通容器）真机整屏白屏与顶栏被遮挡问题：1) 考试同步与课表同步放弃 Compose AndroidView(WebView) 混排，改为原生 LinearLayout 三段物理隔离（顶栏 ComposeView / 中间 FrameLayout(WebView+浮层) / 底栏 ComposeView），彻底避免 WebView 越界盖死顶栏和整屏纯白；2) 「我的」页「校外走云中成电」与「记住密码」开关在 ON_RESUME 时实时同步底层设置，解决开关显示关闭但实际仍连 WebVPN 超时的假死问题。",
+  "sha256": "272816f8f040a51cb6d4757e2a203ce4c225866f38c504844568b74394cb7966"
 }
