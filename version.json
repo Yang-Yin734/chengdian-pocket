@@ -1,7 +1,7 @@
 {
-  "versionCode": 38,
-  "versionName": "0.5.5",
-  "url": "https://raw.githubusercontent.com/Yang-Yin734/chengdian-pocket/main/apk/chengdian-pocket-0.5.5.apk",
-  "notes": "修复华为鸿蒙（卓易通容器）真机整屏白屏与顶栏被遮挡问题：1) 考试同步与课表同步放弃 Compose AndroidView(WebView) 混排，改为原生 LinearLayout 三段物理隔离（顶栏 ComposeView / 中间 FrameLayout(WebView+浮层) / 底栏 ComposeView），彻底避免 WebView 越界盖死顶栏和整屏纯白；2) 「我的」页「校外走云中成电」与「记住密码」开关在 ON_RESUME 时实时同步底层设置，解决开关显示关闭但实际仍连 WebVPN 超时的假死问题。",
-  "sha256": "272816f8f040a51cb6d4757e2a203ce4c225866f38c504844568b74394cb7966"
+  "versionCode": 39,
+  "versionName": "0.6.0",
+  "url": "https://raw.githubusercontent.com/Yang-Yin734/chengdian-pocket/main/apk/chengdian-pocket-0.6.0.apk",
+  "notes": "v0.6.0 大版本更新：1) 设置页「打开教务同步」升级为课表+考试联合抓取，支持自由勾选录入；2) 考试同步新增第四级学期 ID 自动兜底与进页自动读取，解决学年学期框为空同步不了的问题；3) 打开应用即自动同步空闲教室、课表与考试，且数据库区分来源（eams/manual），同步绝不删除用户手动添加的课程与考试；4) 去掉「记住密码」开关，默认本机加密永久保留，原位置改为「教务账号密码」（设置/更改）；5) 课表页移除当前时刻横线与圆点，新增 WakeUp 风格左右切周过渡动画；6) 修复课程进度统计，精确到当前周与下课时刻并去重；7) 「氛围壁纸」（4 套含星辰/银杏/山峦/几何元素）与「自定义壁纸」（相册选图+模糊压暗）全部落地；8) 点击「检查更新」直接检查不再弹清单地址页；新增独立「关于成电口袋」详情页（含 GitHub 开源仓库与点 Star 引导）。",
+  "sha256": "6484f6b237f1cc91d146934e9e65f0d7b2749c5b74dfe94ab44783ed596b4f98"
 }
